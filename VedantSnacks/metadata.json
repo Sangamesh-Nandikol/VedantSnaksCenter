@@ -1,0 +1,6 @@
+{
+  "name": "Vedant Snack Center",
+  "description": "Fresh Indian snacks and sweets prepared daily. Order Vada Pav, Samosa, Dhokla, and delicious traditional sweets.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,45 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600&family=Material+Icons&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF6B00;
+  --color-secondary: #2E7D32;
+  --color-accent: #FFC107;
+  --font-poppins: "Poppins", "Open Sans", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-body: "Poppins", sans-serif;
+  --font-sans: "Poppins", "Open Sans", sans-serif;
+}
+
+/* Custom styles for high-fidelity interactive elements */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #1f2937; /* Dark Gray */
+  background-color: #f9fafb; /* Light clean off-white background */
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF6B00;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e05e00;
+}
+
